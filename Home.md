@@ -1,1 +1,1 @@
-Welcome to the palette-creator wiki!
+* [Privacy Policy](https://github.com/unindented/palette-creator/wiki/Privacy-Policy)
